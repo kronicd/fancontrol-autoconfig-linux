@@ -69,3 +69,7 @@ Use the exact filenames (like `pwm2` or `temp1_input`) in the script.
 
 ## How it works
 The installer adds a `systemd` override. Before the `fancontrol` service starts, it runs `update-fancontrol-config.sh` to build a fresh `/etc/fancontrol` based on your current hardware IDs.
+
+---
+
+If this saved you some time, you can [buy me a coffee on Ko-fi](https://ko-fi.com/bonzitechnology).
